@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Goku Ultra 3 - Bio Link</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <!-- Tela de Entrada -->
+  <div id="telaEntrada" class="tela-entrada">
+    <div class="container-entrada">
+      <div class="glitch-text" data-text="CLICK TO ENTER...">
+        CLICK TO ENTER...
+      </div>
+      <div class="pulse"></div>
+    </div>
+  </div>
+
+  <!-- Página Principal -->
+  <div id="paginaPrincipal" class="pagina-principal hidden">
+    <!-- Banner/Imagem de Fundo -->
+    <div id="bannerOverlay" class="banner-overlay"></div>
+    
+    <!-- Fundo com efeito -->
+    <div class="fundo-animado"></div>
+    
+    <div class="container">
+      <!-- Imagem de Perfil -->
+      <div class="perfil-container">
+        <div class="imagem-perfil-wrapper">
+          <img id="imagemPerfil" src="assets/profile.jpg" alt="Perfil" class="imagem-perfil">
+          <div class="glow-effect"></div>
+        </div>
+      </div>
+
+      <!-- Nome e Descrição -->
+      <div class="info-container">
+        <h1 id="nome" class="nome-glitch">gokuxultra3</h1>
+        <p id="descricao" class="descricao">noprocederdacaminhada.</p>
+        <p id="localidade" class="localidade">🇧🇷 BRASIL</p>
+      </div>
+
+      <!-- Visualizações -->
+      <div class="stats-container">
+        <div class="stat-item">
+          <span class="stat-icon">👁️</span>
+          <span id="visualizacoes" class="stat-number">77</span>
+        </div>
+      </div>
+
+      <!-- Redes Sociais -->
+      <div class="redes-sociais">
+        <a id="discord-btn" href="#" class="botao-rede discord" target="_blank">
+          <i class="fab fa-discord"></i>
+        </a>
+        <a id="tiktok-btn" href="#" class="botao-rede tiktok" target="_blank">
+          <i class="fab fa-tiktok"></i>
+        </a>
+        <a id="instagram-btn" href="#" class="botao-rede instagram" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+
+      <!-- Player de Música -->
+      <div class="player-container">
+        <div class="player-info">
+          <img id="albumArt" src="assets/profile.jpg" alt="Album" class="album-art">
+          <div class="player-text">
+            <p id="musicaTitulo" class="musica-titulo">Não Temos Medo</p>
+            <p id="musicaArtista" class="musica-artista">TZ da Coronel</p>
+          </div>
+        </div>
+
+        <div class="player-controls">
+          <div class="tempo-display">
+            <span id="tempoAtual" class="tempo">0:00</span>
+            <span class="separador">—</span>
+            <span id="tempoTotal" class="tempo" id="duracao">2:15</span>
+          </div>
+          <div class="progress-bar">
+            <div id="progressoMusica" class="progresso"></div>
+          </div>
+          <div class="botoes-player">
+            <button id="btnAnterior" class="btn-player">
+              <i class="fas fa-step-backward"></i>
+            </button>
+            <button id="btnPlayPause" class="btn-player btn-play">
+              <i class="fas fa-play"></i>
+            </button>
+            <button id="btnProximo" class="btn-player">
+              <i class="fas fa-step-forward"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Áudio (oculto) -->
+    <audio id="audioMusica" preload="auto">
+      <source src="assets/musica.mp3" type="audio/mpeg">
+      Seu navegador não suporta áudio HTML5.
+    </audio>
+  </div>
+
+  <!-- Scripts -->
+  <script src="config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
